@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190" role="img" aria-label="GITHUB // PROFILE TELEMETRY">
+<rect width="760" height="190" rx="12" fill="#0D1117"/>
+<text x="26" y="34" fill="#39FF88" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15" font-weight="700">GITHUB // PROFILE TELEMETRY</text>
+<rect x="22" y="55" width="170" height="105" rx="9" fill="#161B22" stroke="#30363D"/>
+<text x="36" y="82" fill="#8B949E" font-family="Arial,sans-serif" font-size="10">PUBLIC REPOSITORIES</text>
+<text x="36" y="128" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="32" font-weight="700">12</text>
+<rect x="206" y="55" width="170" height="105" rx="9" fill="#161B22" stroke="#30363D"/>
+<text x="220" y="82" fill="#8B949E" font-family="Arial,sans-serif" font-size="10">STARS EARNED</text>
+<text x="220" y="128" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="32" font-weight="700">0</text>
+<rect x="390" y="55" width="170" height="105" rx="9" fill="#161B22" stroke="#30363D"/>
+<text x="404" y="82" fill="#8B949E" font-family="Arial,sans-serif" font-size="10">FOLLOWERS</text>
+<text x="404" y="128" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="32" font-weight="700">0</text>
+<rect x="574" y="55" width="170" height="105" rx="9" fill="#161B22" stroke="#30363D"/>
+<text x="588" y="82" fill="#8B949E" font-family="Arial,sans-serif" font-size="10">CONTRIBUTIONS · 12 MONTHS</text>
+<text x="588" y="128" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="32" font-weight="700">95</text>
+<text x="26" y="180" fill="#8B949E" font-family="Arial,sans-serif" font-size="10">Updated automatically · github.com/Stanley-Goff</text>
+</svg>

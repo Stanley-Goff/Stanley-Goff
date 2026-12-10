@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="260" viewBox="0 0 760 260" role="img" aria-label="LANGUAGES // BY CODE VOLUME">
+<rect width="760" height="260" rx="12" fill="#0D1117"/>
+<text x="26" y="34" fill="#39FF88" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15" font-weight="700">LANGUAGES // BY CODE VOLUME</text>
+<rect x="26" y="66" width="708" height="12" rx="6" fill="#30363D"/>
+<rect x="26.00" y="66" width="299.75" height="12" fill="#39FF88"/>
+<rect x="325.75" y="66" width="191.03" height="12" fill="#58A6FF"/>
+<rect x="516.78" y="66" width="104.80" height="12" fill="#D2A8FF"/>
+<rect x="621.58" y="66" width="54.64" height="12" fill="#F0883E"/>
+<rect x="676.22" y="66" width="28.66" height="12" fill="#F778BA"/>
+<rect x="704.88" y="66" width="13.38" height="12" fill="#A5D6FF"/>
+<rect x="718.26" y="66" width="15.74" height="12" fill="#8B949E"/>
+<circle cx="34" cy="108" r="4" fill="#39FF88"/>
+<text x="48" y="112" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="13">JavaScript</text>
+<text x="730" y="112" text-anchor="end" fill="#8B949E" font-family="Arial,sans-serif" font-size="12">42.3%</text>
+<circle cx="34" cy="131" r="4" fill="#58A6FF"/>
+<text x="48" y="135" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="13">CSS</text>
+<text x="730" y="135" text-anchor="end" fill="#8B949E" font-family="Arial,sans-serif" font-size="12">27.0%</text>
+<circle cx="34" cy="154" r="4" fill="#D2A8FF"/>
+<text x="48" y="158" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="13">SCSS</text>
+<text x="730" y="158" text-anchor="end" fill="#8B949E" font-family="Arial,sans-serif" font-size="12">14.8%</text>
+<circle cx="34" cy="177" r="4" fill="#F0883E"/>
+<text x="48" y="181" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="13">Python</text>
+<text x="730" y="181" text-anchor="end" fill="#8B949E" font-family="Arial,sans-serif" font-size="12">7.7%</text>
+<circle cx="34" cy="200" r="4" fill="#F778BA"/>
+<text x="48" y="204" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="13">HTML</text>
+<text x="730" y="204" text-anchor="end" fill="#8B949E" font-family="Arial,sans-serif" font-size="12">4.0%</text>
+<circle cx="34" cy="223" r="4" fill="#A5D6FF"/>
+<text x="48" y="227" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="13">Jupyter Notebook</text>
+<text x="730" y="227" text-anchor="end" fill="#8B949E" font-family="Arial,sans-serif" font-size="12">1.9%</text>
+<circle cx="34" cy="246" r="4" fill="#8B949E"/>
+<text x="48" y="250" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="13">Other</text>
+<text x="730" y="250" text-anchor="end" fill="#8B949E" font-family="Arial,sans-serif" font-size="12">2.2%</text>
+<text x="26" y="244" fill="#8B949E" font-family="Arial,sans-serif" font-size="10">Based on language bytes in non-fork, non-archived public repositories.</text>
+</svg>
