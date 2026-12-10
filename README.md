@@ -92,12 +92,13 @@ Infrastructure: Docker Compose · Nginx · Cloudflare Tunnel
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Stanley-Goff&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9&rank_icon=github" alt="GitHub profile statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Stanley-Goff&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF88&text_color=C9D1D9" alt="Most used languages" />
+<img src="./profile/stats.svg" alt="GitHub profile statistics" />
+
+<img src="./profile/top-languages.svg" alt="Most used languages" />
 
 <img src="./profile/streak.svg" alt="GitHub contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Stanley-Goff&bg_color=0D1117&color=39FF88&line=39FF88&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph" />
+<img src="./profile/activity.svg" alt="GitHub contribution activity over the last 12 months" />
 
 </div>
 
